@@ -98,7 +98,7 @@ export default function Round() {
         <LinkCards>
           <LinkCard to="/01/eve" tone="ev" kicker="Игра" title="Сыграй за Еву" text="Угадай вопрос Боба и попробуй его обмануть." />
           <LinkCard to="/01/theory" tone="x" kicker="Теория" title="Почему это работает" text="Формулы без упрощений: проверка, порядок, нулевое разглашение." />
-          <LinkCard to="01/lab/" external tone="c" kicker="Лаборатория" title="Настоящий обмен" text="3072 бита, два изолированных окна, всё в браузере." />
+          <LinkCard to="/01/lab" tone="c" kicker="Лаборатория" title="Настоящий обмен" text="3072 бита, Алиса и Боб в отдельных потоках, всё в браузере." />
         </LinkCards>
       </section>
     </Page>

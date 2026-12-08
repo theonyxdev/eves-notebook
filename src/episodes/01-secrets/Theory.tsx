@@ -80,7 +80,7 @@ export default function Theory() {
           </Section>
         </div>
 
-        <p className={styles.after}><Link to="/01">← К раунду</Link> · <Link to="/01/eve">Сыграй за Еву</Link> · <a href="01/lab/">Настоящий обмен</a></p>
+        <p className={styles.after}><Link to="/01">← К раунду</Link> · <Link to="/01/eve">Сыграй за Еву</Link> · <Link to="/01/lab">Настоящий обмен</Link></p>
       </main>
     </Page>
   );

@@ -10,6 +10,7 @@ const secrets: Episode = {
     '': lazy(() => import('./Round')),
     theory: lazy(() => import('./Theory')),
     eve: lazy(() => import('./PlayEve')),
+    lab: lazy(() => import('./lab/Lab')),
   },
 };
 
