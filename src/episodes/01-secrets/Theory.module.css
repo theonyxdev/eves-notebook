@@ -1,0 +1,24 @@
+.list { display: grid; gap: 12px; max-width: 760px; padding-top: 18px; }
+
+.section {
+  padding: 0 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg2);
+}
+.section[open] { border-color: #343b50; }
+.section summary {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  padding: 16px 0;
+  font-size: 19px;
+  font-weight: 800;
+  list-style: none;
+  cursor: pointer;
+}
+.section summary::-webkit-details-marker { display: none; }
+
+.n { color: var(--eve); font: 700 13px var(--mono); }
+.body { padding: 0 0 18px; }
+.after { margin-top: 18px; }

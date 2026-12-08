@@ -1,0 +1,6 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Сторона протокола</title><link rel="stylesheet" href="role.css">
+<div class="eyebrow" id="who"></div><h2 id="title"></h2>
+<div id="prover" hidden><p>Секрет x остаётся здесь</p><div class="value" id="secret">•••• •••• •••• ••••</div><div class="buttons"><button id="reveal">Показать мне</button><button id="begin" class="primary" disabled>Начать доказательство</button><button id="answer" disabled>Ответить</button></div><label><input id="corrupt" type="checkbox"> Испортить ответ для проверки</label><details><summary>Мой секрет целиком</summary><textarea id="secretFull" readonly aria-label="Секрет только в области отправителя"></textarea></details></div>
+<div id="verifier" hidden><p>Секрета x здесь нет</p><div class="value" id="publicValue">Ожидаю открытое значение Y</div><div class="buttons"><button id="ask" class="primary" disabled>Задать вопрос</button><button id="check" disabled>Проверить</button></div><div class="equation">gᶻ ≟ T · Yᶜ (mod p)</div><details><summary>Вычисленная проверка</summary><textarea id="calculation" readonly aria-label="Обе стороны равенства"></textarea></details></div>
+<div class="status" id="status">Соединяю окна…</div>
+<script src="protocol.js"></script><script src="role.js"></script></html>

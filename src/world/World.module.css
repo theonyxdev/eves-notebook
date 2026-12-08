@@ -1,0 +1,24 @@
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.caption {
+  font: 600 20px var(--sans);
+  fill: var(--dim);
+  opacity: 0.8;
+  text-anchor: middle;
+}
+
+.hit {
+  fill: transparent;
+  cursor: pointer;
+  outline: none;
+}
+
+.hit:focus-visible {
+  stroke: var(--eve);
+  stroke-width: 2;
+  stroke-dasharray: 6 8;
+}
